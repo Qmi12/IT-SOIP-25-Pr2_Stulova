@@ -1,0 +1,14 @@
+C:\Users\Qmi_\source\repos\кт8(лхп)\bin\Debug\кт8(лхп).exe.config
+C:\Users\Qmi_\source\repos\кт8(лхп)\bin\Debug\кт8(лхп).exe
+C:\Users\Qmi_\source\repos\кт8(лхп)\bin\Debug\кт8(лхп).pdb
+C:\Users\Qmi_\source\repos\кт8(лхп)\obj\Debug\кт8(лхп).csproj.AssemblyReference.cache
+C:\Users\Qmi_\source\repos\кт8(лхп)\obj\Debug\кт8(лхп).csproj.CoreCompileInputs.cache
+C:\Users\Qmi_\source\repos\кт8(лхп)\obj\Debug\кт8(лхп).exe
+C:\Users\Qmi_\source\repos\кт8(лхп)\obj\Debug\кт8(лхп).pdb
+C:\Users\Acer\Desktop\введение в программирование\кт8(лхп)\bin\Debug\кт8(лхп).exe.config
+C:\Users\Acer\Desktop\введение в программирование\кт8(лхп)\bin\Debug\кт8(лхп).exe
+C:\Users\Acer\Desktop\введение в программирование\кт8(лхп)\bin\Debug\кт8(лхп).pdb
+C:\Users\Acer\Desktop\введение в программирование\кт8(лхп)\obj\Debug\кт8(лхп).csproj.AssemblyReference.cache
+C:\Users\Acer\Desktop\введение в программирование\кт8(лхп)\obj\Debug\кт8(лхп).csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\введение в программирование\кт8(лхп)\obj\Debug\кт8(лхп).exe
+C:\Users\Acer\Desktop\введение в программирование\кт8(лхп)\obj\Debug\кт8(лхп).pdb
